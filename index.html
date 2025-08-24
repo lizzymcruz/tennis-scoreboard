@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="score-card">
+            <div id="score-card-wrapper">
+                <div id="card-title">
+                    <h1>Court No. 1</h1>
+                </div>
+                <div id="card-score">
+                    <div id="card-button" class="card">
+                        <h3>Add Points</h3>
+                        <button id="p1-button" onclick="addpointP1()">+Score</button>
+                        <button id="p2-button" onclick="addpointP2()">+Score</button>
+                    </div>
+                    <div id="card-points" class="card">
+                        <h3>Points</h3>
+                            <p id="p1-point" class="score">0</p>
+                            <p id="p2-point" class="score">0</p>   
+                    </div>
+                    <div id="card-games" class="card">
+                        <h3>Games</h3>
+                        <p id="p1-game" class="score">0</p>
+                        <p id="p2-game" class="score">0</p>
+                    </div>
+                    <div id="card-sets" class="card">
+                        <h3>Sets</h3>
+                        <p id="p1-set" class="score">0</p>
+                        <p id="p2-set" class="score">0</p>
+                    </div>
+                    <div id="card-players" class="card">
+                        <h3>Players</h3>
+                        <p id="p1" class="player">Player 1</p>
+                        <p id="p2" class="player">Player 2</p>
+                    </div>
+                    <div id="card-prevsets" class="card">
+                        <h3>Previous Set</h3>
+                        <p id="p1-prevset" class="prev"></p>
+                        <p id="p2-prevset" class="prev"></p>
+                    </div>
+                </div>
+                <div id="score-card-result">
+                    <h2>Match Result:</h2>
+                    <p id="p1-result" ></p>
+                    <p id="p2-result" ></p>
+                </div>
+                <div id="new-game">
+                    <button id="newgame-button" onclick="newGame()">New Game</button>
+                </div>
+            </div>
+        </div>
+    <script src="index.js"></script>
+    </body>
+</html>

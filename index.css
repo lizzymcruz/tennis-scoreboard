@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    font-family: Aurach, Helvetica, sans-serif;
+    color: white;
+  
+}
+@font-face {
+  font-family: Aurach;
+  src: url(aurach-heavy.woff2);
+}
+
+h1{
+    font-size: 50px;
+}
+
+h2{
+    font-size: 45px;
+}
+
+h3{
+    font-size: 30px;
+}
+
+button{
+    padding: 1rem 2rem;
+    margin: .5rem 0;
+    font-size: 20px;
+    font-family: Aurach;
+    background: white;
+    color: #10141c;
+    border: none;
+    
+}
+
+button:hover{
+    border: 1px solid white;
+    background: #1b5659;
+    color: white;
+}
+
+#score-card{
+    padding: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+     
+}
+
+#score-card-wrapper{
+    background: #1b5659;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 800px;
+    width: 1240px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+#card-score{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#card-title{
+    text-align: center;
+    border-bottom: 2px solid white;
+    width: 90%;
+}
+
+#score-card-result{
+    padding: 0;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+
+}
+
+
+
+#card-button{
+    border-right: 0;
+    padding: 1.5rem 0;
+    width: 130px;
+}
+
+#card-sets{
+    width: 65px;
+}
+
+#card-prevsets{
+    width: 270px;
+    background: palegoldenrod;
+    color: #10141c;
+}
+
+
+#p1-point, #p2-point{
+    background: #c9e238;
+    color: #10141c;
+}
+
+
+
+#p1-game, #p2-game, #p1-set, #p2-set{
+    background: palegoldenrod;
+    color: #10141c;
+}
+
+#p1-result, #p2-result{
+    font-size: 50px;
+    color: #f1d128;
+}
+
+.playeraddpoint{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.card{
+    height: 100%;
+    text-align: center;
+    margin: 0 1.5rem;
+}
+
+.score{
+    font-size: 50px;
+    margin: 1rem 0;
+    padding: 5px;
+    background: palegoldenrod;
+    width: 65px;
+}
+
+.player{
+    font-size: 50px;
+    margin: 1rem 0;
+    padding: 5px 20px;
+    background: #f1d128;
+    color: #10141c;
+}
+
+.prev{
+    font-size: 25px;
+}
+
